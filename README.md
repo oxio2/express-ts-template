@@ -1,4 +1,4 @@
-# 🍃 Express + TypeScript Template
+# Express + TypeScript Template
 
 A minimal starter for building **Express.js** apps with **TypeScript** and handy Node.js scripts.  
 No extra fluff — just the basics to get you coding fast.
