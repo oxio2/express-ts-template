@@ -3,16 +3,12 @@
 A minimal starter for building **Express.js** apps with **TypeScript** and handy Node.js scripts.  
 No extra fluff — just the basics to get you coding fast.
 
----
-
 ## 🚀 Features
 
 - ⚡ **Express.js 5** — latest and greatest
 - 📦 **TypeScript** — type safety out of the box
 - 🔄 **Nodemon + Concurrently** — hot reload & auto rebuild
 - 🧹 **Rimraf** — clean builds
-
----
 
 ## 📂 Getting Started
 
@@ -41,8 +37,6 @@ No extra fluff — just the basics to get you coding fast.
    npm run serve
    ```
 
----
-
 ## 📜 Scripts
 
 | Script          | Description                                |
@@ -50,8 +44,6 @@ No extra fluff — just the basics to get you coding fast.
 | `npm run build` | Compile TypeScript to `dist/`              |
 | `npm start`     | Run compiled app from `dist/index.js`      |
 | `npm run serve` | Watch + rebuild TypeScript, restart server |
-
----
 
 ## 📝 License
 
